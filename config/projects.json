@@ -1,0 +1,60 @@
+{
+  "portfolio": {
+    "owner": "Leonardo Ribeiro de Almeida",
+    "tagline": "Último semestre de Ciências da Computação • Bots, Automações e muito mais.",
+    "website": "",
+    "github": "https://github.com/TheRibeiro",
+    "linkedin": "https://www.linkedin.com/in/leonardoribeiroo/"
+  },
+  "projects": [
+    {
+      "id": "email-filter-bot",
+      "name": "Email Filter Bot",
+      "emoji": "📧",
+      "description": "Filtra e classifica emails automaticamente usando IA para separar o que importa do spam.",
+      "status": "development",
+      "techStack": ["Node.js", "Gmail API", "OpenAI", "n8n"],
+      "color": "#00D4AA",
+      "repository": "",
+      "features": [
+        "Classificação de emails por IA",
+        "Notificações no Discord dos emails importantes",
+        "Filtros customizáveis"
+      ],
+      "createdAt": "2026-03-23"
+    },
+    {
+      "id": "portfolio-bot",
+      "name": "Portfolio Discord Bot",
+      "emoji": "🤖",
+      "description": "Este bot! Configura automaticamente o servidor Discord como portfólio de projetos.",
+      "status": "active",
+      "techStack": ["Node.js", "discord.js v14"],
+      "color": "#7C3AED",
+      "repository": "",
+      "features": [
+        "Setup automático do servidor",
+        "Canais dedicados por projeto",
+        "Embeds estilizados com detalhes dos projetos",
+        "Comando /addproject para adicionar novos projetos"
+      ],
+      "createdAt": "2026-03-23"
+    },
+    {
+      "id": "n8n-workflows",
+      "name": "n8n Workflow Automations",
+      "emoji": "⚙️",
+      "description": "Coleção de automações n8n para produtividade e integração de dados.",
+      "status": "development",
+      "techStack": ["n8n", "JavaScript", "REST APIs"],
+      "color": "#FF6D5A",
+      "repository": "",
+      "features": [
+        "Automação de pipelines de dados",
+        "Integrações via webhook",
+        "Tarefas agendadas"
+      ],
+      "createdAt": "2026-03-23"
+    }
+  ]
+}

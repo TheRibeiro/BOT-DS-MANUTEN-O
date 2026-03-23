@@ -1,0 +1,37 @@
+{
+  "serverName": "🖥️ Leonardo Ribeiro | Portfolio",
+  "categories": [
+    {
+      "name": "━━━ 🏠 WELCOME ━━━",
+      "channels": [
+        { "name": "welcome", "type": "text", "topic": "Bem-vindo ao portfólio! Comece aqui." },
+        { "name": "about-me", "type": "text", "topic": "Sobre o desenvolvedor por trás dos projetos." },
+        { "name": "announcements", "type": "text", "topic": "Últimas atualizações e novidades." }
+      ]
+    },
+    {
+      "name": "━━━ 🛠️ PROJECTS ━━━",
+      "channels": "__AUTO_FROM_PROJECTS__"
+    },
+    {
+      "name": "━━━ 💬 COMMUNITY ━━━",
+      "channels": [
+        { "name": "general-chat", "type": "text", "topic": "Discussão geral." },
+        { "name": "suggestions", "type": "text", "topic": "Sugira features ou novos projetos." },
+        { "name": "voice-lounge", "type": "voice", "topic": "" }
+      ]
+    },
+    {
+      "name": "━━━ 📚 RESOURCES ━━━",
+      "channels": [
+        { "name": "tech-stack", "type": "text", "topic": "Tecnologias e ferramentas que uso." },
+        { "name": "links-and-docs", "type": "text", "topic": "Links úteis e documentação." }
+      ]
+    }
+  ],
+  "roles": [
+    { "name": "👑 Portfolio Owner", "color": "#E74C3C", "hoist": true },
+    { "name": "⭐ Visitor", "color": "#3498DB", "hoist": true },
+    { "name": "🔔 Announcements", "color": "#9B59B6", "hoist": false }
+  ]
+}
